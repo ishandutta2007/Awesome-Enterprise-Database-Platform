@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Enterprise Advanced & MongoDB Atlas](https://mongodb.com)**  
-
-  Commercial enterprise document database platform offering advanced security (LDAP/Kerberos, client-side field-level encryption), Ops Manager automation, BI Connector, and multi-region Atlas cloud clusters.
-
-
-
-- **[Couchbase Enterprise & Capella](https://couchbase.com)**  
-
-  Enterprise multi-model NoSQL document database combining memory-first key-value performance, SQL++ declarative querying, full-text/vector search, and cross-datacenter replication (XDCR).
-
-
-
-- **[Oracle Database Enterprise Edition & Autonomous Database](https://oracle.com)**  
-
-  Flagship enterprise converged relational database featuring Real Application Clusters (RAC), Active Data Guard, Partitioning, JSON Relational Duality, and AI Vector Search.
-
-
-
-- **[IBM Db2](https://ibm.com)**  
-
-  Enterprise relational and analytical database engineered for high-throughput OLTP, BLU Acceleration in-memory columnar processing, pureScale clustering, and mainframe/hybrid integration.
-
-
-
-- **[Microsoft SQL Server Enterprise & Azure SQL](https://microsoft.com)**  
-
-  Enterprise relational database platform featuring Always On availability groups, In-Memory OLTP, columnstore indexes, transparent data encryption, and hybrid Azure Arc management.
-
-
-
-- **[CockroachDB Enterprise & CockroachDB Cloud](https://cockroachlabs.com)**  
-
-  Enterprise distributed SQL database engineered for multi-region serializable ACID transactions, automated range rebalancing, geo-partitioning, and zero-RPO survivability.
-
-
-
-- **[YugabyteDB Managed & YugabyteDB Anywhere](https://yugabyte.com)**  
-
-  Commercial enterprise platform for PostgreSQL-compatible distributed SQL featuring automated multi-region clustering, xCluster async replication, and self-service DBaaS orchestration.
-
-
-
-- **[SingleStore (formerly MemSQL)](https://singlestore.com)**  
-
-  Distributed, real-time hybrid transactional and analytical (HTAP) SQL database uniting lock-free in-memory rowstores, disk-backed columnstores, JSON, and native vector search.
-
-
-
-- **[DataStax Enterprise & Astra DB](https://datastax.com)**  
-
-  Commercial scale-out NoSQL and vector data platform built on Apache Cassandra adding enterprise security, multi-model graph/search capabilities, and serverless cloud operations.
-
-
-
-- **[ScyllaDB Enterprise & ScyllaDB Cloud](https://scylladb.com)**  
-
-  High-throughput, low-latency commercial NoSQL database drop-in compatible with Apache Cassandra and Amazon DynamoDB (`Alternator`) APIs with workload prioritization and enterprise support.
+| Platform | Description | Pricing (Starting Paid Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft SQL Server Enterprise & Azure SQL](https://microsoft.com)** | Enterprise relational database platform featuring Always On availability groups, In-Memory OLTP, columnstore indexes, transparent data encryption, and hybrid Azure Arc management. | Starts at **~$4.90/month** (Azure SQL Basic DTU tier, 5 DTUs / 2 GB) | **Always Free (Azure SQL Free Offer):** 100,000 vCore seconds/month, 32 GB data storage, and 32 GB backup storage per database (up to 10 databases per subscription) | **~$245B+ annual revenue** / ~$3T+ market cap (Microsoft) |
+| **[Oracle Database Enterprise Edition & Autonomous Database](https://oracle.com)** | Flagship enterprise converged relational database featuring Real Application Clusters (RAC), Active Data Guard, Partitioning, JSON Relational Duality, and AI Vector Search. | Starts at **~$0.336/ECPU/hr** + **$118.40/TB/month** storage (Autonomous Database Serverless) | **Always Free:** 2 Autonomous Database instances, 20 GB storage each, 1 OCPU equiv., max 30 simultaneous sessions; plus 30-day OCI trial with $300 credits | **~$57B annual revenue** / ~$400B+ market cap (Oracle) |
+| **[IBM Db2](https://ibm.com)** | Enterprise relational and analytical database engineered for high-throughput OLTP, BLU Acceleration in-memory columnar processing, pureScale clustering, and mainframe/hybrid integration. | Starts at **$99/month** (Db2 on Cloud Standard tier) | **Always Free (Lite Plan):** 200 MB storage, max 15 concurrent connections, single schema, multi-tenant (requires manual reactivation every 30 days) | **~$63B annual revenue** / ~$200B+ market cap (IBM) |
+| **[MongoDB Enterprise Advanced & MongoDB Atlas](https://mongodb.com)** | Commercial enterprise document database platform offering advanced security (LDAP/Kerberos, client-side field-level encryption), Ops Manager automation, BI Connector, and multi-region Atlas cloud clusters. | Starts at **$0.08/hr** (~$57/month for M10 dedicated cluster; Flex tier from $0/mo pay-as-you-go) | **Always Free (M0 Cluster):** 512 MB storage, shared RAM/vCPU, capped at 100 ops/sec and 500 connections, auto-pauses after 30 days of inactivity | **~$2.46B FY26 revenue** / ~$22B–$27B market cap (MongoDB) |
+| **[CockroachDB Enterprise & CockroachDB Cloud](https://cockroachlabs.com)** | Enterprise distributed SQL database engineered for multi-region serializable ACID transactions, automated range rebalancing, geo-partitioning, and zero-RPO survivability. | Starts at **$0/month** pay-as-you-go (Basic tier; **$0.20/1M RUs** & **$0.50/GiB-month** beyond free allowance) | **Always Free (Basic Tier):** 50 million Request Units (RUs)/month and 10 GiB storage/month (~$15/mo credit equivalent) | **~$160M–$180M est. revenue** / $5B peak valuation (~$2B secondary) (Cockroach Labs) |
+| **[Couchbase Enterprise & Capella](https://couchbase.com)** | Enterprise multi-model NoSQL document database combining memory-first key-value performance, SQL++ declarative querying, full-text/vector search, and cross-datacenter replication (XDCR). | Starts at **$0.15/hr per node** (Capella Basic pay-as-you-go) | **Always Free:** 1-node (~8 GB) prototyping cluster with Data, Index, Query & Search services; auto-pauses after prolonged inactivity | **~$220M–$230M revenue** / ~$1.35B acquisition valuation (Couchbase, acquired by Haveli) |
+| **[DataStax Enterprise & Astra DB](https://datastax.com)** | Commercial scale-out NoSQL and vector data platform built on Apache Cassandra adding enterprise security, multi-model graph/search capabilities, and serverless cloud operations. | Pay-as-you-go serverless (billed per read/write/storage unit beyond monthly credit) | **Always Free:** **$25/month** recurring credit, up to 5 Astra DB Serverless databases; auto-hibernates when credits are exhausted or inactive | **~$145M–$170M est. revenue** / $1.6B peak valuation (DataStax, acquired by IBM in 2025) |
+| **[YugabyteDB Managed & YugabyteDB Anywhere](https://yugabyte.com)** | Commercial enterprise platform for PostgreSQL-compatible distributed SQL featuring automated multi-region clustering, xCluster async replication, and self-service DBaaS orchestration. | Starts at **~$0.10/GB/month** storage + per-vCPU hourly compute (Aeon Standard tier) | **Always Free (Sandbox Cluster):** 1 single-node cluster, 2 vCPU, 4 GB RAM, 10 GB disk, 15 concurrent connections (pauses after 10 days inactivity, deleted after 15 days) | **~$45M–$50M est. revenue** / $1.3B valuation (Yugabyte) |
+| **[SingleStore (formerly MemSQL)](https://singlestore.com)** | Distributed, real-time hybrid transactional and analytical (HTAP) SQL database uniting lock-free in-memory rowstores, disk-backed columnstores, JSON, and native vector search. | Starts at **$0.99/hr** (S-00 size: 2 vCPU, 16 GB RAM at 0.25 credits/hr; $3.96/credit) | **Always Free (Shared Tier):** 1 GB compressed storage (~4 GB uncompressed), 1 attached database; plus **$500** in starter credits for Standard tier | **~$123M+ ARR** / ~$500M buyout valuation ($1.3B peak) (SingleStore) |
+| **[ScyllaDB Enterprise & ScyllaDB Cloud](https://scylladb.com)** | High-throughput, low-latency commercial NoSQL database drop-in compatible with Apache Cassandra and Amazon DynamoDB (`Alternator`) APIs with workload prioritization and enterprise support. | Starts at **on-demand hourly** instance pricing (Standard, Professional & Premium plans) | **Free Trial Only:** **30-day** Developer Free Trial (on entry-level instances like AWS `t3.micro`) or **48-hour** Production Evaluation trial (1 per account) | **~$37M–$83M est. revenue** / ~$417M–$583M est. valuation (ScyllaDB) |
 
 
 
