@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#111b33" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="300" rx="16" fill="url(#grid)" opacity="0.6" />
+
+  <!-- Animated Ambient Orbs (Behind Foreground) -->
+  <circle cx="220" cy="150" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="150;120;150" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="160" r="190" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="160;190;160" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Data Flow Lines (Behind Foreground) -->
+  <g stroke-width="1.5" fill="none" opacity="0.35">
+    <path d="M 40 240 Q 300 180 600 240 T 1160 220" stroke="#38bdf8" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="64" dur="4s" repeatCount="indefinite" />
+    </path>
+    <path d="M 40 60 Q 350 110 700 55 T 1160 80" stroke="#a855f7" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="64" to="0" dur="5s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Subtle Pulsing Nodes on Edges -->
+  <g fill="#38bdf8" opacity="0.6">
+    <circle cx="90" cy="70" r="4">
+      <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1110" cy="230" r="4" fill="#c084fc">
+      <animate attributeName="r" values="3;6;3" dur="3.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Guaranteed Unobscured) -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="130" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Enterprise Database Platform
+    </text>
+    <rect x="440" y="148" width="320" height="4" rx="2" fill="url(#accentGrad)" />
+    <text x="600" y="185" font-size="19" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Distributed SQL, NoSQL &amp; Multi-Model Engines
+    </text>
+    <text x="600" y="218" font-size="14" font-weight="600" fill="#38bdf8" letter-spacing="1.5">
+      ACID SERIALIZABILITY  •  HTAP  •  MULTI-REGION  •  KUBERNETES OPERATORS
+    </text>
+  </g>
+</svg>
